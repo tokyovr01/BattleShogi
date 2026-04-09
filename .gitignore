@@ -114,3 +114,7 @@ InitTestScene*.unity*
 ehthumbs.db
 Thumbs.db
 Desktop.ini
+
+# API Keys and Secrets
+.env
+/[Aa]ssets/Resources/GoogleApiSettings.asset*
