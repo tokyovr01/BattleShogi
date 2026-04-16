@@ -19,7 +19,7 @@ public static class TestRunGemini
             Debug.Log("Testing Gemini...");
             var settings = GoogleApiSettings.Get();
             var client = new GenerativeAIClient(settings);
-            var model = client.GetModel(Models.Gemini_2_0_Flash);
+            var model = client.GetModel("models/gemini-3-flash-preview");
             
             var request = new GenerateContentRequest
             {
